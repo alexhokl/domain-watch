@@ -9,7 +9,7 @@ timeout: "1200s" # 20 minutes
 steps:
   # A tag-triggered build is the last chance to catch a regression before the
   # image is deployed, so the tests gate the build.
-  - name: "golang:1.26"
+  - name: "golang:1.27"
     id: Test
     waitFor: ["-"]
     entrypoint: go
